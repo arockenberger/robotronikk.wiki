@@ -1,0 +1,1 @@
+A sensor that helps a robot find paths around and between obstacles. 180-deg field of view and 300 mm max range, refresh rate is max 67hz. Ca 7 deg resolution. Uses IR light
