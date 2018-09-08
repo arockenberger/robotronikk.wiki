@@ -1,4 +1,4 @@
-# 2x 10A Brushed ESC Motor Speed Controller With Brake For 1/16-24 RC Car Boat
+## 10A Brushed ESC Motor Speed Controller With Brake For 1/16-24 RC Car Boat
 |Param | Value |
 |---|---|
 |Use|Vehicles & Remote Control Toys|
